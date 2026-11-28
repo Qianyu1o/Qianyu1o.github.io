@@ -128,6 +128,8 @@ html.article .top { background: var(--bg); text-shadow: none; }
 .seq { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 .seq.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .seq.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.seq.sixteen { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; max-width: 36rem; }
+.seq.sixteen a { display: block; }
 .seq figure { margin: 0; }
 .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 64rem; }
 .tiles figure { margin: 0; }
@@ -272,6 +274,9 @@ html.article .top { background: var(--bg); text-shadow: none; }
   .count .what { display: none; }
   .pair { grid-template-columns: minmax(0, 1fr); }
   .seq, .seq.five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .seq.sixteen { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
+  .seq.fsd { grid-auto-flow: row dense; }
+  .seq.fsd .wm { grid-column: 1 / -1; }
   .seq.three { grid-template-columns: minmax(0, 1fr); }
   .tiles { gap: 8px; }
   .palette { grid-template-columns: repeat(4, minmax(0, 1fr)); row-gap: 18px; }
@@ -324,36 +329,32 @@ html.article .top { background: var(--bg); text-shadow: none; }
   <p class="quote">不生不灭，不垢不净，不增不减<br>Neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing.<br><span style="font-style:normal;font-size:0.8em">The Heart Sutra</span></p>
   <p class="lede"><em>The Fifth Season</em> exists somewhere between day and night, between one season and another. It is a field in which things are never quite still, even when nothing seems to move.</p>
   <figure><img src="img/fs-clay-grid.jpg" width="2000" height="1130" alt="White model of the scene, nine cameras, one frame each: wide, low, close, from above, orbiting, two at her head and two across the pond. Blender test render" loading="lazy"></figure>
-  <figure><img src="img/fs-cover-63.jpg" width="960" height="540" alt="Night. From above, a fixed spot on the water, the crystal brim crossing its edge" loading="lazy"></figure>
-  <figure><img src="img/fs-3.jpg" width="1920" height="1080" alt="Night. Shot 3 of 7, close. Blender test render" loading="lazy"></figure>
   <p>Set in a prolonged summer, <em>The Fifth Season</em> inhabits a time outside the familiar rhythm of seasons. It is neither an arrival nor an ending, but a space in between, where light, matter and perception quietly change.</p>
-  <figure><img src="img/fs-4.jpg" width="1920" height="1080" alt="Night. Shot 4 of 7, from above. Blender test render" loading="lazy"></figure>
   <p>Nothing arises and nothing ceases. Still, the light keeps changing.</p>
-  <div class="pair">
-    <figure><img src="img/fs-p11.jpg" width="960" height="540" alt="From above, a strong spot on the water below her" loading="lazy"></figure>
-    <figure><img src="img/fs-p19.jpg" width="960" height="540" alt="From above, the spot's pool of light filling the frame" loading="lazy"></figure>
+  <div class="seq five fsd">
+    <figure><img src="img/fs-d1.jpg" width="960" height="540" alt="Bright day. From low down, her raised arm among the trees. Blender test render" loading="lazy"></figure>
+    <figure><img src="img/fs-d2.jpg" width="960" height="540" alt="Late afternoon, a warm low sun behind her. From the side, standing in the water. Blender test render" loading="lazy"></figure>
+    <figure><img src="img/fs-d3.jpg" width="960" height="540" alt="Late afternoon, warm light from the side. Close and low at the water, her hands on the surface. Blender test render" loading="lazy"></figure>
+    <figure class="wm"><img src="img/fs-d4.jpg" width="960" height="540" alt="Towards dusk. Low at the water, she sits back in the pond. Blender test render" loading="lazy"></figure>
+    <figure><img src="img/fs-d5.jpg" width="960" height="540" alt="Dusk. Close, her hand at her head, almost in the dark. Blender test render" loading="lazy"></figure>
   </div>
-  <figure><img src="img/fs-5.jpg" width="1920" height="1080" alt="Night. Shot 5 of 7, the fold. Blender test render" loading="lazy"></figure>
-  <figure><img src="img/fs-6.jpg" width="1920" height="1080" alt="Dawn. Shot 6 of 7, low, at the water. Blender test render" loading="lazy"></figure>
-  <div class="seq five">
-    <figure><img src="img/fs-q32.jpg" width="1286" height="723" alt="Sequence, frame 1: the crystal brim, level, under a strong spot" loading="lazy"></figure>
-    <figure><img src="img/fs-q41.jpg" width="1286" height="723" alt="Sequence, frame 2: the brim from above, the spot on the water" loading="lazy"></figure>
-    <figure><img src="img/fs-q49.jpg" width="960" height="540" alt="Sequence, frame 3: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-    <figure><img src="img/fs-q50.jpg" width="960" height="540" alt="Sequence, frame 4: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-    <figure><img src="img/fs-q51.jpg" width="960" height="540" alt="Sequence, frame 5: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-    <figure><img src="img/fs-q52.jpg" width="960" height="540" alt="Sequence, frame 6: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-    <figure><img src="img/fs-q53.jpg" width="960" height="540" alt="Sequence, frame 7: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-    <figure><img src="img/fs-q54.jpg" width="960" height="540" alt="Sequence, frame 8: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-    <figure><img src="img/fs-q55.jpg" width="960" height="540" alt="Sequence, frame 9: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-    <figure><img src="img/fs-q56.jpg" width="960" height="540" alt="Sequence, frame 10: from above, the spot on the water, the brim turning" loading="lazy"></figure>
-  </div>
-  <figure><img src="img/fs-f2.jpg" width="1920" height="1080" alt="Night. Looking down through the brim, the generated life around her" loading="lazy"></figure>
-  <figure><img src="img/fs-f3.jpg" width="1920" height="1080" alt="Night. The ring of beads from the fisheye camera above her head" loading="lazy"></figure>
-  <figure><img src="img/fs-f4.jpg" width="1920" height="1080" alt="Night. The brim and its strands, lit from above" loading="lazy"></figure>
-  <div class="seq three">
-    <figure><img src="img/fs-s15.jpg" width="960" height="540" alt="Sequence, frame 1: the brim seen from above in the dark" loading="lazy"></figure>
-    <figure><img src="img/fs-s16.jpg" width="960" height="540" alt="Sequence, frame 2: the brim seen from above in the dark" loading="lazy"></figure>
-    <figure><img src="img/fs-s17.jpg" width="960" height="540" alt="Sequence, frame 3: the brim lit, the pond behind" loading="lazy"></figure>
+  <div class="seq sixteen">
+    <a href="img/fs-cover-63.jpg" target="_blank" rel="noopener"><img src="img/fs-t-cover-63.jpg" width="480" height="270" alt="Night. From above, a fixed spot on the water, the crystal brim crossing its edge" loading="lazy"></a>
+    <a href="img/fs-3.jpg" target="_blank" rel="noopener"><img src="img/fs-t-3.jpg" width="480" height="270" alt="Night. Shot 3 of 7, close. Blender test render" loading="lazy"></a>
+    <a href="img/fs-4.jpg" target="_blank" rel="noopener"><img src="img/fs-t-4.jpg" width="480" height="270" alt="Night. Shot 4 of 7, from above. Blender test render" loading="lazy"></a>
+    <a href="img/fs-p11.jpg" target="_blank" rel="noopener"><img src="img/fs-t-p11.jpg" width="480" height="270" alt="From above, a strong spot on the water below her" loading="lazy"></a>
+    <a href="img/fs-p19.jpg" target="_blank" rel="noopener"><img src="img/fs-t-p19.jpg" width="480" height="270" alt="From above, the spot's pool of light filling the frame" loading="lazy"></a>
+    <a href="img/fs-5.jpg" target="_blank" rel="noopener"><img src="img/fs-t-5.jpg" width="480" height="270" alt="Night. Shot 5 of 7, the fold. Blender test render" loading="lazy"></a>
+    <a href="img/fs-6.jpg" target="_blank" rel="noopener"><img src="img/fs-t-6.jpg" width="480" height="270" alt="Dawn. Shot 6 of 7, low, at the water. Blender test render" loading="lazy"></a>
+    <a href="img/fs-q32.jpg" target="_blank" rel="noopener"><img src="img/fs-t-q32.jpg" width="480" height="270" alt="Sequence, frame 1: the crystal brim, level, under a strong spot" loading="lazy"></a>
+    <a href="img/fs-q41.jpg" target="_blank" rel="noopener"><img src="img/fs-t-q41.jpg" width="480" height="270" alt="Sequence, frame 2: the brim from above, the spot on the water" loading="lazy"></a>
+    <a href="img/fs-q53.jpg" target="_blank" rel="noopener"><img src="img/fs-t-q53.jpg" width="480" height="270" alt="Sequence, frame 7: from above, the spot on the water, the brim turning" loading="lazy"></a>
+    <a href="img/fs-f2.jpg" target="_blank" rel="noopener"><img src="img/fs-t-f2.jpg" width="480" height="270" alt="Night. Looking down through the brim, the generated life around her" loading="lazy"></a>
+    <a href="img/fs-f3.jpg" target="_blank" rel="noopener"><img src="img/fs-t-f3.jpg" width="480" height="270" alt="Night. The ring of beads from the fisheye camera above her head" loading="lazy"></a>
+    <a href="img/fs-f4.jpg" target="_blank" rel="noopener"><img src="img/fs-t-f4.jpg" width="480" height="270" alt="Night. The brim and its strands, lit from above" loading="lazy"></a>
+    <a href="img/fs-s15.jpg" target="_blank" rel="noopener"><img src="img/fs-t-s15.jpg" width="480" height="270" alt="Sequence, frame 1: the brim seen from above in the dark" loading="lazy"></a>
+    <a href="img/fs-s16.jpg" target="_blank" rel="noopener"><img src="img/fs-t-s16.jpg" width="480" height="270" alt="Sequence, frame 2: the brim seen from above in the dark" loading="lazy"></a>
+    <a href="img/fs-s17.jpg" target="_blank" rel="noopener"><img src="img/fs-t-s17.jpg" width="480" height="270" alt="Sequence, frame 3: the brim lit, the pond behind" loading="lazy"></a>
   </div>
   <dl class="facts">
     <dt>Status</dt><dd>In production</dd>
