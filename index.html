@@ -7,7 +7,7 @@
 <meta name="description" content="Qianyu (Nova) Wang, multimedia artist working with animacy: moving image, real-time 3D and generative media.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Marcellus+SC&display=swap">
 <style>
 /* Layout: the home page is an interactive poster: one image fills the screen, light type sits on it, and the
    index of works floats on the left. Hover a work to put it on the poster; scroll, drag or click to leaf through.
@@ -22,9 +22,10 @@
   --rule: rgba(243, 239, 230, 0.2);
   --accent: #e9d5aa;        /* set per work */
   --tbc: #5a4f20;
-  --display: "Instrument Serif", "Iowan Old Style", Georgia, serif;
-  --serif: "Source Serif 4", "Iowan Old Style", Georgia, serif;
-  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+  --title: "Marcellus SC", Georgia, serif;
+  --display: "Marcellus", Georgia, serif;
+  --serif: "Marcellus", Georgia, serif;
+  --mono: "Marcellus SC", Georgia, serif;
   --gl: max(clamp(16px, 3.2vw, 44px), env(safe-area-inset-left, 0px));
   --gr: max(clamp(16px, 3.2vw, 44px), env(safe-area-inset-right, 0px));
   color-scheme: dark;
@@ -37,7 +38,7 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
 a:focus-visible, button:focus-visible { outline: 1px solid var(--accent); outline-offset: 4px; }
 p { margin: 0; }
-h1, h2 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 0.95; text-wrap: balance; }
+h1, h2 { font-family: var(--title); font-weight: 400; margin: 0; line-height: 0.95; text-wrap: balance; }
 img { max-width: 100%; display: block; }
 .label { font: 500 0.72rem/1.4 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
 .tbc { background: var(--tbc); padding: 0 0.25em; border-radius: 2px; }
@@ -71,7 +72,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
   padding: 0 var(--gr) calc(22px + env(safe-area-inset-bottom, 0px)) var(--gl); pointer-events: none; }
 .poster-foot > * { pointer-events: auto; }
 .headline { display: grid; gap: 10px; min-width: 0; }
-.headline h1 { font-size: clamp(3.4rem, 11.5vw, 11rem); line-height: 0.86; color: rgba(243, 239, 230, 0.94); mix-blend-mode: screen; letter-spacing: -0.01em; }
+.headline h1 { font-size: clamp(2.8rem, 7.2vw, 7rem); line-height: 0.86; color: rgba(243, 239, 230, 0.94); mix-blend-mode: screen; letter-spacing: -0.01em; }
 .read { font: 500 0.75rem/1.4 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); justify-self: start; text-shadow: 0 1px 14px rgba(0, 0, 0, 0.5); }
 .read:hover { text-decoration: underline; text-underline-offset: 5px; }
 .count { display: grid; justify-items: end; gap: 8px; text-align: right; text-shadow: 0 1px 14px rgba(0, 0, 0, 0.55); }
@@ -94,7 +95,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
 .hero img { width: 100%; height: 100%; max-width: none; object-fit: cover; }
 .hero .veil { background: linear-gradient(0deg, var(--bg) 0%, rgba(0, 0, 0, 0) 45%); }
 .hero-text { position: absolute; left: var(--gl); right: var(--gr); bottom: clamp(28px, 6vh, 64px); display: grid; gap: 12px; }
-.hero-text h1 { font-size: clamp(3.2rem, 9vw, 8.5rem); line-height: 0.88; }
+.hero-text h1 { font-size: clamp(2.6rem, 6.4vw, 6rem); line-height: 0.88; }
 /* a wide hero (heroFull) is shown whole, with the title under it instead of over it */
 .hero.full { height: auto; padding: var(--toph, 112px) var(--gr) 0 var(--gl); }
 .hero.full img { width: auto; max-width: 100%; height: auto; max-height: calc(100svh - var(--toph, 112px) - 24px); object-fit: contain; display: block; }
@@ -111,7 +112,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
   .hero.full .hero-text { position: static; padding: 28px 0 8px; margin: 0 var(--gr) 0 var(--gl); }
 }
 .plain-head { padding: calc(120px + env(safe-area-inset-top, 0px)) var(--gr) 24px var(--gl); display: grid; gap: 12px; }
-.plain-head h1 { font-size: clamp(3rem, 8vw, 7rem); }
+.plain-head h1 { font-size: clamp(2.4rem, 6vw, 5.5rem); }
 .body { padding: 24px var(--gr) 96px var(--gl); display: grid; gap: 40px; }
 .body .col { max-width: 40rem; display: grid; gap: 18px; }
 .body p { font-size: 1.08rem; color: var(--soft); }
@@ -128,8 +129,6 @@ html.article .top { background: var(--bg); text-shadow: none; }
 .seq { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
 .seq.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .seq.five { grid-template-columns: repeat(5, minmax(0, 1fr)); }
-.seq.sixteen { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 4px; max-width: 36rem; }
-.seq.sixteen a { display: block; }
 .seq figure { margin: 0; }
 .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; max-width: 64rem; }
 .tiles figure { margin: 0; }
@@ -239,7 +238,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
   .hero.full { display: flex; align-items: flex-end; gap: clamp(24px, 3vw, 48px); }
   .hero.full img { flex: 0 1 auto; min-width: 0; }
   .hero.full .hero-text { flex: 1 1 0; min-width: 12rem; padding: 0; }
-  .hero.full .hero-text h1 { font-size: clamp(3rem, 5.6vw, 6.5rem); }
+  .hero.full .hero-text h1 { font-size: clamp(2.4rem, 4.2vw, 5rem); }
   .essay .er.qside > .seq.dets { grid-column: 1 / span 8; grid-row: 1; }
   .essay .er.qside > .eq { grid-column: 9 / span 4; grid-row: 1; align-self: end; }
   .essay .er.qside > .seq.four { grid-column: 1 / -1; grid-row: 2; }
@@ -262,7 +261,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
 .body a { text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 4px; }
 .body a:hover { text-decoration-color: var(--accent); }
 .next { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--rule); padding-top: 22px; }
-.next a { text-decoration: none; font: 400 clamp(2rem, 5vw, 3.6rem)/1 var(--display); }
+.next a { text-decoration: none; font: 400 clamp(1.7rem, 3.8vw, 2.8rem)/1 var(--title); }
 .next a:hover { color: var(--accent); }
 
 @media (max-width: 720px) {
@@ -270,11 +269,10 @@ html.article .top { background: var(--bg); text-shadow: none; }
   .headline .label { display: none; }
   .works b { font-size: 1.35rem; }
   .works small { display: none; }
-  .headline h1 { font-size: clamp(2.6rem, 13vw, 4rem); }
+  .headline h1 { font-size: clamp(2rem, 9vw, 3rem); }
   .count .what { display: none; }
   .pair { grid-template-columns: minmax(0, 1fr); }
   .seq, .seq.five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .seq.sixteen { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; }
   .seq.fsd { grid-auto-flow: row dense; }
   .seq.fsd .wm { grid-column: 1 / -1; }
   .seq.three { grid-template-columns: minmax(0, 1fr); }
@@ -330,6 +328,8 @@ html.article .top { background: var(--bg); text-shadow: none; }
   <p class="lede"><em>The Fifth Season</em> exists somewhere between day and night, between one season and another. It is a field in which things are never quite still, even when nothing seems to move.</p>
   <figure><img src="img/fs-clay-grid.jpg" width="2000" height="1130" alt="White model of the scene, nine cameras, one frame each: wide, low, close, from above, orbiting, two at her head and two across the pond. Blender test render" loading="lazy"></figure>
   <p>Set in a prolonged summer, <em>The Fifth Season</em> inhabits a time outside the familiar rhythm of seasons. It is neither an arrival nor an ending, but a space in between, where light, matter and perception quietly change.</p>
+  <p>Two times run through the work. One belongs to the body: a dance that returns again and again, never quite the same. The other belongs to the place: a forest pond passing from day through dusk into night. The figure seems made of water and glass. In daylight it almost dissolves; at dusk only an outline holds; at night it exists mostly as reflection. The body does not change. What changes is our ability to see it.</p>
+  <p>The dance is a solitary ritual, performed in a dimension where no one else can be met. Like many Buddhist practices, it begins by turning towards the self and ends by letting the self go: the body is slowly absorbed into water, foliage and light, until figure and ground can no longer be told apart. Tiantai Buddhism names this <em>yizheng bu’er</em> (依正不二), the non-duality of a being and its environment. Made while living with loss, the work extends the same view to death, treating it not as an end but as a change of state.</p>
   <p>Nothing arises and nothing ceases. Still, the light keeps changing.</p>
   <div class="seq five fsd">
     <figure><img src="img/fs-d1.jpg" width="960" height="540" alt="Bright day. From low down, her raised arm among the trees. Blender test render" loading="lazy"></figure>
@@ -338,26 +338,8 @@ html.article .top { background: var(--bg); text-shadow: none; }
     <figure class="wm"><img src="img/fs-d4.jpg" width="960" height="540" alt="Towards dusk. Low at the water, she sits back in the pond. Blender test render" loading="lazy"></figure>
     <figure><img src="img/fs-d5.jpg" width="960" height="540" alt="Dusk. Close, her hand at her head, almost in the dark. Blender test render" loading="lazy"></figure>
   </div>
-  <div class="seq sixteen">
-    <a href="img/fs-cover-63.jpg" target="_blank" rel="noopener"><img src="img/fs-t-cover-63.jpg" width="480" height="270" alt="Night. From above, a fixed spot on the water, the crystal brim crossing its edge" loading="lazy"></a>
-    <a href="img/fs-3.jpg" target="_blank" rel="noopener"><img src="img/fs-t-3.jpg" width="480" height="270" alt="Night. Shot 3 of 7, close. Blender test render" loading="lazy"></a>
-    <a href="img/fs-4.jpg" target="_blank" rel="noopener"><img src="img/fs-t-4.jpg" width="480" height="270" alt="Night. Shot 4 of 7, from above. Blender test render" loading="lazy"></a>
-    <a href="img/fs-p11.jpg" target="_blank" rel="noopener"><img src="img/fs-t-p11.jpg" width="480" height="270" alt="From above, a strong spot on the water below her" loading="lazy"></a>
-    <a href="img/fs-p19.jpg" target="_blank" rel="noopener"><img src="img/fs-t-p19.jpg" width="480" height="270" alt="From above, the spot's pool of light filling the frame" loading="lazy"></a>
-    <a href="img/fs-5.jpg" target="_blank" rel="noopener"><img src="img/fs-t-5.jpg" width="480" height="270" alt="Night. Shot 5 of 7, the fold. Blender test render" loading="lazy"></a>
-    <a href="img/fs-6.jpg" target="_blank" rel="noopener"><img src="img/fs-t-6.jpg" width="480" height="270" alt="Dawn. Shot 6 of 7, low, at the water. Blender test render" loading="lazy"></a>
-    <a href="img/fs-q32.jpg" target="_blank" rel="noopener"><img src="img/fs-t-q32.jpg" width="480" height="270" alt="Sequence, frame 1: the crystal brim, level, under a strong spot" loading="lazy"></a>
-    <a href="img/fs-q41.jpg" target="_blank" rel="noopener"><img src="img/fs-t-q41.jpg" width="480" height="270" alt="Sequence, frame 2: the brim from above, the spot on the water" loading="lazy"></a>
-    <a href="img/fs-q53.jpg" target="_blank" rel="noopener"><img src="img/fs-t-q53.jpg" width="480" height="270" alt="Sequence, frame 7: from above, the spot on the water, the brim turning" loading="lazy"></a>
-    <a href="img/fs-f2.jpg" target="_blank" rel="noopener"><img src="img/fs-t-f2.jpg" width="480" height="270" alt="Night. Looking down through the brim, the generated life around her" loading="lazy"></a>
-    <a href="img/fs-f3.jpg" target="_blank" rel="noopener"><img src="img/fs-t-f3.jpg" width="480" height="270" alt="Night. The ring of beads from the fisheye camera above her head" loading="lazy"></a>
-    <a href="img/fs-f4.jpg" target="_blank" rel="noopener"><img src="img/fs-t-f4.jpg" width="480" height="270" alt="Night. The brim and its strands, lit from above" loading="lazy"></a>
-    <a href="img/fs-s15.jpg" target="_blank" rel="noopener"><img src="img/fs-t-s15.jpg" width="480" height="270" alt="Sequence, frame 1: the brim seen from above in the dark" loading="lazy"></a>
-    <a href="img/fs-s16.jpg" target="_blank" rel="noopener"><img src="img/fs-t-s16.jpg" width="480" height="270" alt="Sequence, frame 2: the brim seen from above in the dark" loading="lazy"></a>
-    <a href="img/fs-s17.jpg" target="_blank" rel="noopener"><img src="img/fs-t-s17.jpg" width="480" height="270" alt="Sequence, frame 3: the brim lit, the pond behind" loading="lazy"></a>
-  </div>
   <dl class="facts">
-    <dt>Status</dt><dd>In production</dd>
+    <dt>Year</dt><dd>2026</dd>
     <dt>Form</dt><dd>Moving image, a two-minute loop, with a resin work in development</dd>
   </dl>
 </template>
@@ -377,6 +359,8 @@ html.article .top { background: var(--bg); text-shadow: none; }
 <template id="t-jankspace">
   <h2>Jankspace: Residues of The Stack</h2>
   <p class="lede">A third-person open-world game by Daniel Felstead and Jenn Leung, commissioned by State of Fashion. The player moves through a labyrinth of glossy, crimson showrooms as the digital twin of Julia Fox.</p>
+  <p>The game takes its name from jankspace, Felstead and Leung’s term for the gap between what technology promises and what it delivers, modelled on Rem Koolhaas’s essay “Junkspace” (2001). The game also leads into the gothic underworld of a megastructure called The Stack. Moving through its dark, crimson-lit spaces, the player collects fashion artefacts and pieces the story together from fragments of the film <em>Welcome to Jankspace, Babes</em>.</p>
+  <figure class="fit"><img src="img/jk-06.jpg" width="1920" height="1080" alt="The digital twin lying upside down on a red floor, close up" loading="lazy"></figure>
   <p>I built the game's environments in Unreal Engine, developed materials and bound hair to the character rigs, and worked on 3D animation for the in-world film <em>Welcome to Jankspace, Babes</em>, released on DIS in 2025.</p>
   <div class="tiles">
     <figure><img src="img/jk-02.jpg" width="1641" height="895" alt="The crimson showroom environment. Unreal Engine, work in progress" loading="lazy"></figure>
@@ -384,11 +368,14 @@ html.article .top { background: var(--bg); text-shadow: none; }
     <figure><img src="img/jk-04.jpg" width="1716" height="861" alt="The digital twin lying on the showroom floor" loading="lazy"></figure>
     <figure><img src="img/jk-05.jpg" width="1554" height="756" alt="Face, hair and lashes, close up. Work in progress" loading="lazy"></figure>
   </div>
+  <p>At the State of Fashion Biennale 2026, the game was installed in St Eusebius Church, Arnhem, in a booth of red curtains, with a gaming PC and a pile of black bin bags beside the screen.</p>
+  <div class="seq duo"><a style="flex-grow:0.667" href="img/jk-07.jpg" target="_blank" rel="noopener"><img src="img/jk-07.jpg" width="1200" height="1799" alt="Installation view: the booth of red curtains, a screen on a stand, black bin bags and a gaming PC" loading="lazy"></a><a style="flex-grow:1.499" href="img/jk-08.jpg" target="_blank" rel="noopener"><img src="img/jk-08.jpg" width="2000" height="1334" alt="Installation view: the game on the screen, black bin bags and a gaming PC" loading="lazy"></a></div>
   <dl class="facts">
-    <dt>Role</dt><dd>3D environment artist, Unreal Engine team</dd>
+    <dt>Role</dt><dd>3D artist, Unreal Engine team</dd>
     <dt>Shown</dt><dd>State of Fashion Biennale 2026, <em>Available to Promise</em>, Arnhem, Netherlands</dd>
     <dt></dt><dd><em>Infrastructures: making space for the desires of others</em>, curated by Václav Janoščík, Dům umění Ústí nad Labem, Czech Republic</dd>
     <dt>Credits</dt><dd>Game design and creative direction: Daniel Felstead. Interaction design and development: Jenn Leung. Digital fashion skins: Marie Lueder and Holly Jayne Wild.</dd>
+    <dt>Photo</dt><dd>Eva Broekema (installation views)</dd>
   </dl>
 </template>
 
@@ -500,7 +487,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
   <p class="lede">Qianyu Wang is a multidisciplinary artist working across digital and physical media. Her practice explores animacy, perception and the possibility of seeing the world from new perspectives. Through image-making, moving image and material experimentation, she considers how our relationships with different forms of existence are shaped by the ways we perceive them.</p>
   <p>Wang grew up in a Buddhist family. As a child, she used to water the flowers, and her mother would tell her that the gurgling sound was the flowers drinking. It was a small observation that stayed with her and shaped how she came to understand the world. To this day, it continues to inform her belief that everything has a life of its own. This understanding informs her practice: life is not simply a fixed condition belonging to certain beings, but something that unfolds through relationships between things.</p>
   <p>Living and working within an increasingly fast-paced and technological environment, Wang is interested in how we remain attentive to the world around us. Technology is not only a tool of production in her practice, but also a space for dialogue, where unexpected forms, movements and experiences emerge. Working with real-time 3D, motion capture, AI, moving image and resin, she moves between digital and physical processes, exploring the shifting boundaries between the organic, the artificial and the imagined.</p>
-  <p>Her projects include <em>Wonderland</em> (2024), which explored identity and perspective through 3D scans of her own appearance, creating multiple digital replicas of herself; <em>Animacy 2.0</em> (2025), an ecosystem realised through print and resin; and <em>Jankspace</em> (2026), where she worked as an environment artist constructing spaces for a digital body to inhabit. Her current work, <em>The Fifth Season</em>, continues her ongoing series <em>Instant Fold</em> through a looping film that brings together a digital body, movement and changing environments.</p>
+  <p>Her projects include <em>Wonderland</em> (2024), which explored identity and perspective through 3D scans of her own appearance, creating multiple digital replicas of herself; <em>Animacy 2.0</em> (2025), an ecosystem realised through print and resin; and <em>Jankspace</em> (2026), where she worked as a 3D artist constructing spaces for a digital body to inhabit. Her latest work, <em>The Fifth Season</em> (2026), continues her ongoing series <em>Instant Fold</em> through a looping film that brings together a digital body, movement and changing environments.</p>
   <p>Across her practice, Wang is drawn to moments when perception shifts and familiar things appear differently. Through intimate and emotionally driven encounters with images, materials and space, she invites viewers to pause, reconsider what they see, and discover new ways of relating to the world.</p>
   </div>
   <div class="cv">
@@ -536,7 +523,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
   // [src, width, height, alt text for screen readers, visible caption (only size and material)]
   var WORKS = {
     "fifth-season": {
-      title: "The Fifth Season", kicker: "Instant Fold · Ongoing project", short: "Ongoing",
+      title: "The Fifth Season", kicker: "Instant Fold · 2026", short: "2026",
       images: [
         ["img/fs-f1.jpg", 1920, 1080, "Dusk. The crystal brim from the fisheye camera above her head"],
         ["img/fs-cover-63.jpg", 960, 540, "Night. From above, a fixed spot on the water, the crystal brim crossing its edge"],
@@ -574,6 +561,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
       title: "Jankspace", kicker: "Collaboration · 2026", short: "2026",
       images: [
         ["img/jk-01.jpg", 1920, 1080, "The digital twin, fallen in a showroom. Unreal Engine"],
+        ["img/jk-06.jpg", 1920, 1080, "The digital twin lying upside down on a red floor, close up"],
         ["img/jk-02.jpg", 1641, 895, "The crimson showroom environment. Unreal Engine, work in progress"],
         ["img/jk-03.jpg", 1134, 639, "The digital twin, close up"],
         ["img/jk-04.jpg", 1716, 861, "The digital twin lying on the showroom floor"],
