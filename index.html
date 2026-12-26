@@ -92,7 +92,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
 /* article */
 .article-view { position: relative; }
 .hero { position: relative; height: 100vh; height: 100svh; margin: 0; background: var(--bg); }
-.hero img { width: 100%; height: 100%; max-width: none; object-fit: cover; }
+.hero img, .hero video { width: 100%; height: 100%; max-width: none; object-fit: cover; display: block; }
 .hero .veil { background: linear-gradient(0deg, var(--bg) 0%, rgba(0, 0, 0, 0) 45%); }
 .hero-text { position: absolute; left: var(--gl); right: var(--gr); bottom: clamp(28px, 6vh, 64px); display: grid; gap: 12px; }
 .hero-text h1 { font-size: clamp(2.6rem, 6.4vw, 6rem); line-height: 0.88; }
@@ -525,6 +525,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
   var WORKS = {
     "fifth-season": {
       title: "The Fifth Season", kicker: "Instant Fold · 2026", short: "2026",
+      heroVideo: ["video/fs-loop.mp4", "img/fs-loop-poster.jpg", "Day. The figure dances in the forest pond, a loop from the film"],
       images: [
         ["img/fs-f1.jpg", 1920, 1080, "Dusk. The crystal brim from the fisheye camera above her head"],
         ["img/fs-cover-63.jpg", 960, 540, "Night. From above, a fixed spot on the water, the crystal brim crossing its edge"],
@@ -711,7 +712,11 @@ html.article .top { background: var(--bg); text-shadow: none; }
     var html = "";
     if (w && w.images.length) {
       var hero = w.images[0];
-      html += '<figure class="hero' + (w.heroFull ? ' full' : '') + (w.heroPhone ? ' fullm' : '') + '"><img src="' + hero[0] + '" width="' + hero[1] + '" height="' + hero[2] + '" alt="' + esc(hero[3]) + '"><div class="veil"></div>' +
+      var still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var media = w.heroVideo
+        ? '<video src="' + w.heroVideo[0] + '" poster="' + w.heroVideo[1] + '" muted loop playsinline' + (still ? '' : ' autoplay') + ' preload="auto" aria-label="' + esc(w.heroVideo[2]) + '"></video>'
+        : '<img src="' + hero[0] + '" width="' + hero[1] + '" height="' + hero[2] + '" alt="' + esc(hero[3]) + '">';
+      html += '<figure class="hero' + (w.heroFull ? ' full' : '') + (w.heroPhone ? ' fullm' : '') + '">' + media + '<div class="veil"></div>' +
         '<div class="hero-text"><span class="label">' + esc(w.kicker) + '</span><h1>' + esc(w.title) + '</h1></div></figure>';
     } else {
       html += '<header class="plain-head"><span class="label">' + (w ? esc(w.kicker) : "") + '</span><h1>' + (w ? esc(w.title) : PAGES[k]) + '</h1></header>';
