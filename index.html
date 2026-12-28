@@ -275,6 +275,7 @@ html.article .top { background: var(--bg); text-shadow: none; }
   .headline h1 { font-size: clamp(2rem, 9vw, 3rem); }
   .count .what { display: none; }
   .pair { grid-template-columns: minmax(0, 1fr); }
+  .pair.keep { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
   .seq, .seq.five { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .seq.fsd { grid-auto-flow: row dense; }
   .seq.fsd .wm { grid-column: 1 / -1; }
@@ -329,6 +330,10 @@ html.article .top { background: var(--bg); text-shadow: none; }
   <h2>The Fifth Season</h2>
   <p class="quote">不生不灭，不垢不净，不增不减<br>Neither arising nor ceasing, neither defiled nor pure, neither increasing nor decreasing.<br><span style="font-style:normal;font-size:0.8em">The Heart Sutra</span></p>
   <p class="lede"><em>The Fifth Season</em> exists somewhere between day and night, between one season and another. It is a field in which things are never quite still, even when nothing seems to move.</p>
+  <div class="pair keep">
+    <figure><img src="img/fs-pair-1.jpg" width="1920" height="1080" alt="Night. The edge of the forest pond, grass and stones lit pale at the water" loading="lazy"></figure>
+    <figure><img src="img/fs-pair-2.jpg" width="1920" height="1080" alt="Night. The figure of water and glass sits in the pond among floating leaves, the crystal brim around her" loading="lazy"></figure>
+  </div>
   <figure><img src="img/fs-clay-grid.jpg" width="2000" height="1130" alt="White model of the scene, nine cameras, one frame each: wide, low, close, from above, orbiting, two at her head and two across the pond. Blender test render" loading="lazy"></figure>
   <p>Set in a prolonged summer, <em>The Fifth Season</em> inhabits a time outside the familiar rhythm of seasons. It is neither an arrival nor an ending, but a space in between, where light, matter and perception quietly change.</p>
   <p>Two times run through the work. One belongs to the body: a dance that returns again and again, never quite the same. The other belongs to the place: a forest pond passing from day through dusk into night. The figure seems made of water and glass. In daylight it almost dissolves; at dusk only an outline holds; at night it exists mostly as reflection. The body does not change. What changes is our ability to see it.</p>
